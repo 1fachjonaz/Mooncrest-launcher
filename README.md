@@ -1,43 +1,33 @@
-# 🌙 Mooncrest Launcher
+# MoonCrest Launcher 2
 
-The official launcher developed by **Mooncrest Group**.
+Der Launcher für alle MoonCrest-Produkte: CrestClient, Crest AI und MoonCrest Engine.
 
-Mooncrest Launcher is designed to provide a simple and modern way to install, manage and launch Mooncrest projects.
+Version 2 ist in Entwicklung. Die Oberfläche und das Windows-Fenster stehen. Installieren, Updates, News und Konten gibt es noch nicht. Den bisherigen Launcher findest du im Branch `main`.
 
-## ✨ Features
+## Entwickeln
 
-- Modern and clean user interface
-- Install and manage MLBClient
-- Version selection
-- Project management
-- Automatic launcher updates
-- Customization and cosmetics
-- Support for future Mooncrest projects
+Für die Oberfläche reicht Node 26:
 
-## 🚀 About
+```sh
+npm ci
+npm run dev
+```
 
-Mooncrest Launcher is an official project of Mooncrest Group.
+Danach `http://127.0.0.1:1430` im Browser öffnen.
 
-Our goal is to create a modern launcher that brings all our projects together in one place.
+## Windows-App bauen
 
-## 📦 Installation
+Bei jedem Push auf `v2` baut GitHub Actions die App samt Setup, installiert sie dort und startet sie zur Probe. Das Setup liegt danach beim jeweiligen Lauf unter „Artifacts“. Es ist nicht signiert, deshalb warnt Windows beim Öffnen.
 
-Installation instructions and downloads will be provided with future releases.
+Wer lokal bauen möchte, braucht zusätzlich Rust und die Microsoft C++ Build Tools: `npx tauri build`.
 
-## 🛠️ Development
+## Aufbau
 
-Mooncrest Launcher is actively being developed. Features and functionality may change over time.
-
-Contributions and modifications are welcome under the terms of the MIT License.
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-See the `LICENSE` file for more information.
-
----
-
-**Developed by Mooncrest Group**
-
-🌙 Creating. Building. Innovating.
+| Ordner | Inhalt |
+|---|---|
+| `src/app` | Rahmen, Navigation, Titelleiste |
+| `src/design` | Farben, Schrift und gemeinsame Bausteine |
+| `src/features` | eine Seite pro Bereich |
+| `src/lib` | Einstellungen, Texte, Daten |
+| `catalog` | Produkte und News |
+| `src-tauri` | Windows-Fenster und Rechte |

@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "products": [
+    {
+      "id": "crestclient",
+      "name": "CrestClient",
+      "status": "in_development",
+      "tagline": {
+        "de": "Minecraft-Client mit eigenem Launcher.",
+        "en": "Minecraft client with its own launcher."
+      },
+      "description": {
+        "de": "CrestClient verbindet einen Minecraft-Client mit einem eigenen Launcher und Cosmetics.",
+        "en": "CrestClient combines a Minecraft client with its own launcher and cosmetics."
+      },
+      "media": { "logo": "/products/crestclient.svg", "screenshots": [] },
+      "requirements": null,
+      "releases": []
+    },
+    {
+      "id": "crest-ai",
+      "name": "Crest AI",
+      "status": "in_development",
+      "tagline": {
+        "de": "Dein persönlicher Assistent.",
+        "en": "Your personal assistant."
+      },
+      "description": {
+        "de": "Crest AI soll ein persönlicher Assistent für den PC werden, den du per Sprache und Text bedienst.",
+        "en": "Crest AI is planned as a personal assistant for your PC that you control by voice and text."
+      },
+      "media": { "logo": null, "screenshots": [] },
+      "requirements": null,
+      "releases": []
+    },
+    {
+      "id": "mooncrest-engine",
+      "name": "MoonCrest Engine",
+      "status": "in_development",
+      "tagline": {
+        "de": "Game-Engine für 2D und 3D.",
+        "en": "Game engine for 2D and 3D."
+      },
+      "description": {
+        "de": "MoonCrest Engine ist als eigene Game-Engine für 2D- und 3D-Spiele geplant.",
+        "en": "MoonCrest Engine is planned as an in-house game engine for 2D and 3D games."
+      },
+      "media": { "logo": null, "screenshots": [] },
+      "requirements": null,
+      "releases": []
+    }
+  ]
+}
